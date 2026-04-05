@@ -1,0 +1,15 @@
+[Unit]
+Description=Work Hours Scheduler Telegram Bot
+After=network.target
+
+[Service]
+Type=simple
+User=ponchik
+WorkingDirectory=/home/ponchik/bots/scheduler_bot
+Environment="PATH=/home/ponchik/bots/scheduler_bot/venv/bin"
+ExecStart=/home/ponchik/bots/scheduler_bot/venv/bin/python bot.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
